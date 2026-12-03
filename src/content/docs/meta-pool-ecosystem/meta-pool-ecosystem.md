@@ -2,13 +2,11 @@
 title: Meta Pool Ecosystem
 ---
 
-The Ecosystem DApp simplifies the complex process of authentication for staking, leverage stake (restaking) and vote. Users no longer need to go through a repetitive process to connect their wallets to our distinct platforms. The new seamless experience allows NEAR, Aurora, ETH, Solana, ICP, mpDAO and IP token holders to interact with each DApp without friction.
+The Ecosystem DApp simplifies the complex process of authentication for staking, leverage stake (restaking) and vote. Users no longer need to go through a repetitive process to connect their wallets to our distinct platforms. The new seamless experience allows NEAR, Solana and mpDAO token holders to interact with each DApp without friction.
 
-You can interact in the NEAR + AURORA + ETHEREUM + Solana + ICP Protocol on the same Ecosystem Platform.
+You can interact in the NEAR + Solana Protocol on the same Ecosystem Platform.
 
 ### Multichain Liquid Staking:
-
-In addition to NEAR staking, Meta Pool releases the first ever native Liquid Staking token for the [Aurora Blockchain](https://aurora.dev/), Ethereum Blockchain with [SSV Network](https://ssv.network/) and ICP Network.
 
 * [Stake](https://www.metapool.app/stake)
 * [Read more.](../faq-frequently-asked-questions/faq-by-product/stake/)
