@@ -233,27 +233,6 @@ export default [
             ]
           },
           {
-            "label": "Vote Delegation Program",
-            "items": [
-              {
-                "label": "Vote Delegation Program",
-                "slug": "meta-pool-ecosystem/vote-governance/vote-delegation-program"
-              },
-              {
-                "label": "Delegator",
-                "slug": "meta-pool-ecosystem/vote-governance/vote-delegation-program/delegator"
-              },
-              {
-                "label": "Register as Delegate",
-                "slug": "meta-pool-ecosystem/vote-governance/vote-delegation-program/register-as-delegate"
-              }
-            ]
-          },
-          {
-            "label": "Grants",
-            "slug": "meta-pool-ecosystem/vote-governance/grants"
-          },
-          {
             "label": "Vote for Validators",
             "slug": "meta-pool-ecosystem/vote-governance/vote-for-validators"
           },
