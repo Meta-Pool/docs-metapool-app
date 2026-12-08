@@ -104,7 +104,7 @@ As for mpDAO token we will have to wait and see what tokenomics can work for the
 
 <summary>How to stake on Meta Pool Aurora Network?</summary>
 
-Please, read our [blog](https://medium.com/nearprotocol/stake-near-with-meta-pool-from-aurora-using-metamask-452d8d43a1e4) and [$AURORA stake](../../../meta-pool-ecosystem/stake/) section.
+Please, read our [blog](https://medium.com/@metapool.app) and [$AURORA stake](../../../meta-pool-ecosystem/stake/) section.
 
 
 

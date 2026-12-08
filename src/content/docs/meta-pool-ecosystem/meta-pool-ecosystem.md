@@ -15,7 +15,7 @@ You can interact in the NEAR + Solana Protocol on the same Ecosystem Platform.
 
 Meta Pool builds bridges between blockchain protocols and traditional finance and fintech organizations to offer institutional grade Liquid Staking services. Meta Pool works with custodial partners such as [Fireblocks](https://www.fireblocks.com/) and [Finoa](https://www.finoa.io/). (Qredo was a former institutional partner and is no longer listed as active.)
 
-* [Read more](https://medium.com/meta-pool/liquid-staking-on-near-for-financial-institutions-meta-pool-integrates-with-finoa-custodial-454144aea448).
+* [Read more](https://medium.com/@metapool.app).
 
 ### Leveraged Stake Aggregator (Restake)
 

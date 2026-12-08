@@ -55,7 +55,7 @@ Total supply of $META is 1,000,000,000 tokens.&#x20;
 
 <summary>Can you tell us about your backers?</summary>
 
-More information in our [blogpost.](https://medium.com/meta-pool/meet-the-backers-of-our-seed-round-3a37364683b1)
+More information in our [blogpost.](https://medium.com/@metapool.app)
 
 </details>
 

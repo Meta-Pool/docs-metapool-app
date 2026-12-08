@@ -58,7 +58,7 @@ More information on the [tokenomics.md](../../tokenomics-and-governance/tokenomi
 
 <summary>What about Meta Pool Tokenomics?</summary>
 
-Click on [blog](https://medium.com/meta-pool) and [Tokenomics & Governance](https://app.gitbook.com/s/5HvxIwoS8YhIHItpA1lt/tokenomics-and-governance) section.
+Click on [blog](https://medium.com/@metapool.app) and [Tokenomics & Governance](https://app.gitbook.com/s/5HvxIwoS8YhIHItpA1lt/tokenomics-and-governance) section.
 
 </details>
 
