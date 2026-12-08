@@ -20,7 +20,7 @@ Finally, there was a Middle-security issue, also again a recommendation, that no
 
 The Meta Pool team immediately acknowledged and got to work to address the minor issues and suggestions identified. The team has now implemented all the necessary changes and recommendations. &#x20;
 
-If you have any doubt regarding this audit process,  please visit our [Discord](https://discord.com/invite/znPg3dsTzM) server. We will answer all questions and comments regarding the security report.
+If you have any doubt regarding this audit process,  please visit our [Discord](https://discord.com/servers/meta-pool-774411142936264737) server. We will answer all questions and comments regarding the security report.
 
 Our team will be working to hold the platform to the highest standard possible, showing transparency and respect to our users and always committed to security.
 

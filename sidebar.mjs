@@ -846,7 +846,7 @@ export default [
           },
           {
             "label": "Discord",
-            "link": "https://discord.gg/9DzPZCzzxp",
+            "link": "https://discord.com/servers/meta-pool-774411142936264737",
             "attrs": {
               "target": "_blank"
             }
