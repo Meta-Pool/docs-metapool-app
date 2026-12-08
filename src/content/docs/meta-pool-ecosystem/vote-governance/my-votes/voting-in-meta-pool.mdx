@@ -2,8 +2,6 @@
 title: Voting in Meta Pool
 ---
 
-import { Aside } from '@astrojs/starlight/components';
-
 The Meta Pool DAO operates on NEAR. Vote with Voting Power on the **NEAR** network, as explained below.
 
 ### Voting with Voting Power in NEAR network
@@ -16,29 +14,3 @@ You are already participating with your vote in Meta Pool DAO.
 **You can see your voted positions in My Votes tab from My Votes section.**
 
 <figure><img src="https://1322102881-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F5HvxIwoS8YhIHItpA1lt%2Fuploads%2FqIIupnyJv0hjpY3ScL3P%2Fimage.png?alt=media&#x26;token=3d48ffa3-3e41-47b8-9b2d-9549ad32aee1" alt="" /><figcaption></figcaption></figure>
-
-### **Refresh your Votes**
-
-#### Phase 1: Vote Position Timestamp
-
-The first phase of the **mpip-16** development added to all voting positions the corresponding date on which the transaction that originates the voting position is signed. With this new data included in our contract, we can now perform a cleanup of DAO participants’ voting positions whose age exceeds the 60-day threshold.
-
-#### Phase 2: Refresh Functionality
-
-The second phase of the **mpip-16** development added the **“refresh”** functionality to the contract, allowing DAO participants to revalidate their voting positions on Validators. This updates the issue date of this type of voting position and prevents it from being cleaned up due to age.
-
-> ⚠️ Voting positions on **grants & memes** cannot be revalidated.
-
-#### Phase 3: Cleanup Bot
-
-The third phase of the **mpip-16** development consisted of creating a bot that runs once a day, scanning all voting positions and deleting those older than the 60-day threshold.
-
-
-<Aside type="note">
-
-All voting positions were updated with an issue date of **08/01/2025**. Therefore, after 60 days from that date, the votes will be deleted (with the possibility of revalidating voting positions on Validators).
-
-</Aside>
-
-
-<figure><img src="https://1322102881-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F5HvxIwoS8YhIHItpA1lt%2Fuploads%2FwvUczeasonYUxf2iYktM%2FScreenshot%202025-09-09%20at%204.40.38%E2%80%AFPM.png?alt=media&#x26;token=ee984f8c-2bbd-4ec3-9e6e-12592122c305" alt="" /><figcaption></figcaption></figure>
