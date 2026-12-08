@@ -21,7 +21,7 @@ Useful Meta Pool resources:
 
 See also Socials for Discord, Telegram, Twitter/X, LinkedIn, and TikTok:
 
-* [Discord](https://discord.gg/9DzPZCzzxp)
+* [Discord](https://discord.com/servers/meta-pool-774411142936264737)
 * [Telegram](https://t.me/MetaPoolOfficialChannel)
 * [Twitter / X](https://twitter.com/meta_pool) — @meta\_pool
 * [LinkedIn](https://www.linkedin.com/company/meta-pool/)

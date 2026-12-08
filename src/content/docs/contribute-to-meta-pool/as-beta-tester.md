@@ -8,7 +8,7 @@ First of all, thank you for being part of the early beta testers community of Me
 
 This article works as the basis for testing the different Meta Pool Team domain products. Contains the general guidelines for Beta Testing Process.
 
-If you want to become part of the beta testing team, follow the updates on our Discord [beta-tester](https://discord.gg/6VAx3fxMD6) channel.
+If you want to become part of the beta testing team, follow the updates on our Discord [beta-tester](https://discord.com/servers/meta-pool-774411142936264737) channel.
 
 ### About beta testers
 

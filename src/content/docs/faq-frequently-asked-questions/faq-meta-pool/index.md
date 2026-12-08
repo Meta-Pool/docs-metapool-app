@@ -102,7 +102,7 @@ Yes, you can verify Meta Pool's [Github](https://github.com/Meta-Pool/liquid-sta
 
 <summary>How can I collaborate with Meta Pool?</summary>
 
-Join us in [Discord ](https://discord.com/invite/znPg3dsTzM)and let's talk about it in #🤝-partners-and-proposal channel! You can also fill out the [form](https://airtable.com/shru3vdm0kJzFXXZC).
+Join us in [Discord ](https://discord.com/servers/meta-pool-774411142936264737)and let's talk about it in #🤝-partners-and-proposal channel! You can also fill out the [form](https://airtable.com/shru3vdm0kJzFXXZC).
 
 </details>
 
